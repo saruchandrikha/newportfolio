@@ -6,8 +6,8 @@ const PROFILE = {
   email: "saruraj1502@gmail.com",
   phone: "+919363286335",
   city: "Chennai, Tamil Nadu",
-  linkedin: "#", // paste your LinkedIn URL
-  github: "#", // paste your GitHub URL
+  linkedin: "https://www.linkedin.com/in/saru-chandrikha", // paste your LinkedIn URL
+  github: "https://github.com/saruchandrikha", // paste your GitHub URL
   instagram: "#", // paste your Instagram URL
   resume: "/resume.pdf", // put your PDF in /public
   photo: "/profile.jpg", // put profile.jpg in /public
