@@ -185,14 +185,14 @@ export default function App() {
                 </div>
               </div>
             </div>
-            <div className="mt-16 grid grid-cols-2 gap-4 md:grid-cols-4">
+            {/* <div className="mt-16 grid grid-cols-2 gap-4 md:grid-cols-4">
               {STATS.map(([n, label]) => (
                 <div key={label} className={`rounded-2xl border p-6 text-center ${d.card}`}>
                   <div className="text-4xl font-bold text-sky-400">{n}</div>
                   <div className="mt-1 text-sm text-slate-300">{label}</div>
                 </div>
               ))}
-            </div>
+            </div> */}
           </div>
         </section>
 
